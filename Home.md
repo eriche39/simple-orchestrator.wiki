@@ -23,3 +23,7 @@ Visualization - with visualization and spring dependencies:
             <artifactId>orchestrator-visualization</artifactId>
             <version>1.0</version>
         </dependency>
+
+**1.1**
+
+Added detail meta info in visualization as hover tooltips.
